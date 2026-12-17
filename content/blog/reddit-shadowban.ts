@@ -19,7 +19,7 @@ export const post: Post = {
   targetQuery: "reddit shadowban",
   status: "published",
   published: "2026-10-27",
-  updated: "2026-10-27",
+  updated: "2026-12-17",
   author: "Vijay Singh",
   body: [
     {
@@ -33,7 +33,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "The first job is working out what’s actually happening, because the fix is different for each case. A sitewide flag needs an appeal to Reddit. A community ban needs a conversation with that community’s moderators. Spam filtering needs time and normal participation. Doing the wrong one wastes days and can make things worse. This guide walks through the checks, the causes and the recovery steps, with templates for the messages you’ll need to send.",
+      c: "The first job is working out what’s actually happening, because the fix is different for each case. A sitewide flag needs an appeal to Reddit. A community ban needs a conversation with that community’s moderators. Spam filtering needs time and normal participation. Doing the wrong one wastes days and can make things worse. The check that sorts them takes a minute: open your profile in a logged-out window. If it loads, the problem is one community, not your account.",
     },
     { t: "h2", c: "The three things people call a shadowban" },
     {

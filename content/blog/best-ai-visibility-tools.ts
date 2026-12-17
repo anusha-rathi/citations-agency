@@ -23,7 +23,7 @@ export const post: Post = {
   targetQuery: "best ai visibility tools",
   status: "published",
   published: "2026-11-02",
-  updated: "2026-11-25",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -80,7 +80,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: `<strong>Price:</strong> <a href="${temso}">Launch is $10 per month, Growth is $199 per month</a>, with 15% off for annual billing and a 7-day free trial, no credit card. Every plan includes unlimited client brands and team seats, plus API, MCP and native integrations like Looker Studio. <strong>Engines:</strong> ChatGPT, Perplexity, Gemini, Claude, Grok, Microsoft Copilot, Meta AI, Google AI Overviews and Google AI Mode. Trusted by 1,000+ agencies and rated 4.8 on G2.`,
+      c: `<strong>Price:</strong> <a href="${temso}">Launch is $10 per month, Growth is $199 per month</a>, with 15% off for annual billing and a 7-day free trial, no credit card. Every plan includes unlimited client brands and team seats, plus API, MCP and native integrations like Looker Studio. <strong>Engines:</strong> ChatGPT, Perplexity, Gemini, Claude, Grok, Microsoft Copilot, Meta AI, Google AI Overviews and Google AI Mode. Rated 4.8 on G2 across 23 reviews.`,
     },
     {
       t: "p",

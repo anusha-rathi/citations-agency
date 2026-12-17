@@ -18,7 +18,7 @@ export const post: Post = {
   targetQuery: "what is ai seo",
   status: "published",
   published: "2026-10-29",
-  updated: "2026-10-29",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -28,7 +28,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "If you’re a founder, you’ve probably been told you need “AI SEO” by at least one agency, investor or LinkedIn post this year. It’s a real thing, but the label hides what the work actually is. This guide explains it without jargon, so you can decide how much of it you need and what to do first.",
+      c: "If you’re a founder, you’ve probably been told you need “AI SEO” by at least one agency, investor or LinkedIn post this year. It’s a real thing, but the label hides what the work actually is. Underneath the label there are four jobs: let AI crawlers read your pages, publish pages that answer buyers’ exact questions, get named on the sites AI already trusts, and count what AI says about you each month.",
     },
     { t: "h2", c: "The short version" },
     {

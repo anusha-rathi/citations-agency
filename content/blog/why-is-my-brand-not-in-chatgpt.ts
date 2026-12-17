@@ -18,7 +18,7 @@ export const post: Post = {
   targetQuery: "why is my brand not in chatgpt",
   status: "published",
   published: "2026-10-27",
-  updated: "2026-10-27",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -207,7 +207,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "That covers the most common blockers and starts the slower work. Everything else can follow over the next month.",
+      c: "That covers the most common blockers and starts the slower work. Everything else can follow over the next month. The week-by-week version of that longer work, including the pages and mentions that take months to land, is <a href=\"/blog/how-to-get-cited-by-chatgpt\">how to get cited by ChatGPT</a>.",
     },
     { t: "h2", c: "Who needs to be involved" },
     {

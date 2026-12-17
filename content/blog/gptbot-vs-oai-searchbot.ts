@@ -13,7 +13,7 @@ export const post: Post = {
   targetQuery: "gptbot vs oai-searchbot",
   status: "published",
   published: "2026-10-27",
-  updated: "2026-10-27",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -27,7 +27,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide explains each one in plain terms, then gives you the exact robots.txt lines for each decision you might make.",
+      c: "One line decides whether ChatGPT search can cite you: <code>User-agent: OAI-SearchBot</code> followed by an allow. Every other choice on this page is about training, not visibility.",
     },
     { t: "h2", c: "The four OpenAI bots" },
     {

@@ -14,7 +14,7 @@ export const post: Post = {
   targetQuery: "aeo vs geo vs seo",
   status: "published",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -28,7 +28,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Most of what gets sold as GEO is good SEO with a new name. The work that actually moves AI answers, getting your brand talked about on other people’s pages, is usually missing from the package. This guide explains what each term means, what to keep doing, what to change, and how to split your time.",
+      c: "Most of what gets sold as GEO is good SEO with a new name. The work that actually moves AI answers, getting your brand talked about on other people’s pages, is usually missing from the package. So the budget question has a short answer: keep your SEO spend, and put the new money into mentions on other sites and into prompt research, not into a second on-site overhaul.",
     },
     { t: "h2", c: "What SEO, AEO and GEO mean" },
     {

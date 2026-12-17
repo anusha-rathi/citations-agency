@@ -18,7 +18,7 @@ export const post: Post = {
   targetQuery: "how to get chatgpt to recommend my business",
   status: "published",
   published: "2026-10-29",
-  updated: "2026-10-29",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -32,7 +32,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide focuses on the recommendation: how ChatGPT decides which businesses to name, and the steps that make yours one of them.",
+      c: "Recommendations move when the web starts describing you the same way for the same need, in the same words, on pages you don’t own.",
     },
     { t: "h2", c: "How ChatGPT decides who to recommend" },
     {
@@ -219,7 +219,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Track your target prompts monthly with our <a href=\"/blog/how-to-track-brand-mentions-in-chatgpt\">free tracking method</a>, so you can see which steps moved the answer.",
+      c: "Track your target prompts monthly with our <a href=\"/blog/how-to-track-brand-mentions-in-chatgpt\">free tracking method</a>, so you can see which steps moved the answer. If the recommendation is stuck because the pages under it don’t exist yet, <a href=\"/blog/how-to-get-cited-by-chatgpt\">how to get cited by ChatGPT</a> builds them in order over twelve weeks.",
     },
     {
       t: "callout",
@@ -274,7 +274,7 @@ export const post: Post = {
     { title: "OpenAI: searching the web with ChatGPT", url: openaiSearch, type: "primary", read: "2026-10-29" },
     { title: "Reddit Rules", url: rules, type: "primary", read: "2026-10-29" },
   ],
-  related: ["why-chatgpt-recommends-your-competitor", "why-is-my-brand-not-in-chatgpt", "ai-citations-vs-brand-mentions"],
+  related: ["how-to-get-cited-by-chatgpt", "why-chatgpt-recommends-your-competitor", "ai-citations-vs-brand-mentions"],
   cta: {
     mid: "Want to know exactly what it’ll take for ChatGPT to recommend you? We’ll map the sources and the gaps.",
     title: "Get recommended, not just cited.",

@@ -18,7 +18,7 @@ export const post: Post = {
   targetQuery: "generative engine optimization",
   status: "published",
   published: "2026-10-29",
-  updated: "2026-10-29",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -28,7 +28,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "GEO is one of those terms that went from academic paper to agency service line in about a year. Along the way, the original findings got stretched, simplified and sometimes misquoted. This guide goes back to what the research found, adds what’s been learned since, and turns it into a process you can follow.",
+      c: "GEO is one of those terms that went from academic paper to agency service line in about a year. Along the way, the original findings got stretched, simplified and sometimes misquoted. What survived the last three years of research is the boring part: quotations, real numbers, citations and titles that match the question. Start there.",
     },
     { t: "h2", c: "Where GEO comes from" },
     {
