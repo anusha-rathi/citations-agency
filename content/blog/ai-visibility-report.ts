@@ -16,7 +16,7 @@ export const post: Post = {
   targetQuery: "ai visibility report",
   status: "published",
   published: "2026-10-29",
-  updated: "2026-10-29",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -30,7 +30,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide sets out what a useful monthly report includes, how to collect each number, a one-page template you can copy, and what to watch for if an agency sends you one.",
+      c: "A report that can’t name the prompts it ran, and the date it ran them, isn’t measuring AI visibility at all, whatever else is on the page: no score, no slide count and no tool logo fixes that.",
     },
     { t: "h2", c: "The one question the report must answer" },
     {

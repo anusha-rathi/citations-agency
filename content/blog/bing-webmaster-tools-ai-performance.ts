@@ -16,7 +16,7 @@ export const post: Post = {
   targetQuery: "bing webmaster tools ai performance",
   status: "published",
   published: "2026-10-27",
-  updated: "2026-10-27",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -30,7 +30,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide sets up both tools, step by step, and shows how to turn the report into actions.",
+      c: "Set both up before you buy any AI visibility tool: the AI Performance report gives you a free citation count, and IndexNow gets a new page into that count in hours rather than weeks.",
     },
     { t: "h2", c: "Why Bing matters even if nobody you know uses it" },
     {

@@ -20,7 +20,7 @@ export const post: Post = {
   targetQuery: "reddit seo",
   status: "published",
   published: "2026-11-02",
-  updated: "2026-11-02",
+  updated: "2026-12-17",
   author: "Vijay Singh",
   body: [
     {
@@ -30,7 +30,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Reddit gives a small company something it can’t easily get on its own domain: a page on a site Google already ranks well, published this week. You don’t own that page, and you can’t control the replies, which is why it has to deserve its place. This playbook is for founders and marketers who want Reddit to bring in buyers from search, without getting banned from the communities they need.",
+      c: "Reddit gives a small company something it can’t easily get on its own domain: a page on a site Google already ranks well, published this week. You don’t own that page, and you can’t control the replies, which is why it has to deserve its place. The work is mostly choosing the right threads: keep the buyer questions where Reddit already sits on page one of Google, and skip the ones where it doesn’t.",
     },
     { t: "h2", c: "Why Reddit threads rank" },
     {

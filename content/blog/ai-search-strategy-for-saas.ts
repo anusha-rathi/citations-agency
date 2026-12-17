@@ -18,7 +18,7 @@ export const post: Post = {
   targetQuery: "ai search strategy for saas",
   status: "published",
   published: "2026-11-02",
-  updated: "2026-11-02",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -28,7 +28,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "SaaS is well suited to AI search, because buying software involves the long comparison questions people now bring to ChatGPT: which tool suits a team this size, what it costs, what it integrates with. It’s also crowded, and AI answers name only a few options. This playbook is for B2B SaaS founders and marketing leads who need a practical plan for one quarter, with a small team.",
+      c: "SaaS is well suited to AI search, because buying software involves the long comparison questions people now bring to ChatGPT: which tool suits a team this size, what it costs, what it integrates with. It’s also crowded, and AI answers name only a few options. The honest scope for one quarter with a small team is access, thirty to fifty buyer questions, four or five pages that answer them, and a monthly mention count. Anything wider than that will not finish.",
     },
     { t: "h2", c: "How big should this be for your company?" },
     {

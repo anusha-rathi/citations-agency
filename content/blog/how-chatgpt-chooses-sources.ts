@@ -17,7 +17,7 @@ export const post: Post = {
   targetQuery: "how does chatgpt choose sources",
   status: "published",
   published: "2026-10-29",
-  updated: "2026-10-29",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -31,7 +31,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide walks through how an answer is assembled, what the data shows at each step, and what to change on your pages.",
+      c: "The lever you control fastest is the title and the first sentence: cited pages were the ones whose titles matched the prompt and ChatGPT’s own sub-queries.",
     },
     { t: "h2", c: "How a ChatGPT search answer is built" },
     {
@@ -202,7 +202,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Every cited title is close in meaning to the question. Yours isn’t. The fix is a page that is: “Inventory software for small Shopify stores: how to choose” at <code>/guides/inventory-software-for-shopify</code>, opening with a direct recommendation by order volume, an HTML table comparing options including yours, and setup times. Then contact the roundup’s author. That covers both halves: being retrievable for the sub-query, and being chosen once retrieved.",
+      c: "Every cited title is close in meaning to the question. Yours isn’t. The fix is a page that is: “Inventory software for small Shopify stores: how to choose” at <code>/guides/inventory-software-for-shopify</code>, opening with a direct recommendation by order volume, an HTML table comparing options including yours, and setup times. Then contact the roundup’s author. That covers both halves: being retrievable for the sub-query, and being chosen once retrieved. If you want the whole sequence in order, from crawler access to third-party mentions, it is in <a href=\"/blog/how-to-get-cited-by-chatgpt\">how to get cited by ChatGPT</a>.",
     },
     {
       t: "callout",

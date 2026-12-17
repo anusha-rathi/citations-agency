@@ -14,7 +14,7 @@ export const post: Post = {
   targetQuery: "reddit self-promotion rules",
   status: "published",
   published: "2026-10-26",
-  updated: "2026-10-26",
+  updated: "2026-12-17",
   author: "Vijay Singh",
   body: [
     {
@@ -28,7 +28,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide walks through all three, shows you how to check any community’s rules in five minutes, and gives you templates for mentioning your product without breaking them.",
+      c: "The layer that decides your post’s fate is the community one, not Reddit’s sitewide rules: the same comment can be welcome in one subreddit and removed on sight in the next.",
     },
     { t: "h2", c: "The three layers of Reddit’s rules" },
     {

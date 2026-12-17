@@ -15,7 +15,7 @@ export const post: Post = {
   targetQuery: "how to get cited by chatgpt",
   status: "published",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -54,7 +54,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "You can get either without the other. Well-known brands get named from memory with no link. A good guide can be cited as a source while the answer recommends someone else. Track both, separately.",
+      c: "You can get either without the other. Well-known brands get named from memory with no link. A good guide can be cited as a source while the answer recommends someone else. Track both, separately. For the recommendation rather than the link, start with <a href=\"/blog/how-to-get-chatgpt-to-recommend-your-business\">how to get ChatGPT to recommend your business</a>.",
     },
     { t: "h2", c: "The 3 things that have to be true" },
     {
@@ -99,6 +99,10 @@ export const post: Post = {
     {
       t: "p",
       c: "<strong>5. Skip llms.txt.</strong> Four large studies found AI search crawlers almost never request it. The full breakdown is in <a href=\"/blog/does-llms-txt-work\">does llms.txt work?</a>",
+    },
+    {
+      t: "p",
+      c: "If access is already fixed and ChatGPT still never names you, <a href=\"/blog/why-is-my-brand-not-in-chatgpt\">why your brand isn’t in ChatGPT</a> lists the ten causes in the order that finds the answer fastest.",
     },
     { t: "h2", c: "Phase 2: Build your prompt list (weeks 1–2)" },
     {
@@ -174,6 +178,10 @@ export const post: Post = {
     },
     {
       t: "p",
+      c: "Titles do as much work as opening lines. In Ahrefs’ study of 1.4 million prompts, cited pages had titles closer in meaning to the question and to ChatGPT’s own sub-queries; <a href=\"/blog/how-chatgpt-chooses-sources\">how ChatGPT chooses its sources</a> has the rest of the data.",
+    },
+    {
+      t: "p",
       c: "<strong>Put checkable facts on the page.</strong> Prices with the month you checked them, seat limits, named integrations, setup time. The original <a href=\"https://arxiv.org/abs/2311.09735\">GEO research paper</a> found content changes like these could lift visibility in AI answers by up to 40%. Vague claims (“powerful”, “best-in-class”) give a model nothing to quote.",
     },
     {
@@ -195,6 +203,10 @@ export const post: Post = {
     {
       t: "p",
       c: "This is the phase that moves the answer. <a href=\"https://ahrefs.com/blog/ai-overview-brand-correlation/\">Ahrefs’ study of 75,000 brands</a> found branded web mentions correlated 0.664 with visibility in Google’s AI Overviews, three times more than backlinks (0.218). Brands in the top quarter for mentions averaged 169 AI Overview mentions; the next quarter averaged 14. Being talked about is the lever.",
+    },
+    {
+      t: "p",
+      c: "If one competitor is named in every answer and you’re in none, <a href=\"/blog/why-chatgpt-recommends-your-competitor\">why ChatGPT recommends your competitor</a> has a 30-minute diagnosis and the fix for each cause.",
     },
     {
       t: "p",
@@ -308,7 +320,7 @@ export const post: Post = {
     { title: "GEO: Generative Engine Optimization (KDD 2024)", url: "https://arxiv.org/abs/2311.09735", type: "primary", read: "2026-10-25" },
     { title: "Adrian Holovaty: Adding a feature because ChatGPT incorrectly thinks it exists", url: "https://www.holovaty.com/writing/chatgpt-fake-feature/", type: "press", read: "2026-10-25" },
   ],
-  related: ["how-to-rank-in-chatgpt", "why-chatgpt-recommends-your-competitor", "aeo-vs-geo-vs-seo"],
+  related: ["how-chatgpt-chooses-sources", "why-chatgpt-recommends-your-competitor", "why-is-my-brand-not-in-chatgpt"],
   cta: {
     mid: "Want Phases 1 and 2 done for you? We check crawler access and run your buyers’ prompts across ChatGPT, Perplexity and Gemini.",
     title: "Get your prompt baseline, free.",

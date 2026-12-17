@@ -16,7 +16,7 @@ export const post: Post = {
   targetQuery: "how to choose a reddit marketing agency",
   status: "published",
   published: "2026-11-02",
-  updated: "2026-11-02",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -26,12 +26,12 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Hiring the wrong Reddit agency costs more than the retainer. Bad posts get removed, accounts get banned, and a thread calling out your fake review can sit on page one of Google for your brand name. Picking well takes about two hours of careful questions. This playbook is for founders and marketers comparing two or three agencies right now.",
+      c: "Hiring the wrong Reddit agency costs more than the retainer. Bad posts get removed, accounts get banned, and a thread calling out your fake review can sit on page one of Google for your brand name. Picking well takes about two hours of careful questions. Two hours of the right questions is enough, and most of them are about samples rather than pitches.",
     },
-    { t: "h2", c: "Before you take a call: write down three things" },
+    { t: "h2", c: "What should you decide before you take a call?" },
     {
       t: "p",
-      c: "Agencies will shape the conversation around what they sell. Decide these first, so you can judge their answers against your needs.",
+      c: "Agencies steer the call toward what they sell. Decide these three things first, and you can judge their answers against your own needs instead of their pitch.",
     },
     {
       t: "ol",
@@ -41,12 +41,12 @@ export const post: Post = {
         "<strong>Your red lines.</strong> Agree internally what you won’t accept. We’d suggest no anonymous praise of your own product, no bought accounts and no bought votes.",
       ],
     },
-    { t: "h2", c: "The 12 questions, and what good answers sound like" },
+    { t: "h2", c: "Which 12 questions should you ask, and what does a good answer sound like?" },
     {
       t: "p",
-      c: "Ask all 12 on the call, and ask for the important ones in writing afterwards. Vague answers to questions 1, 2 and 7 should end the conversation.",
+      c: "Ask all 12 on the call. Get the important ones in writing afterwards. A vague answer to question 1, 2 or 7 ends the conversation, and there is no good reason for one.",
     },
-    { t: "h3", c: "Accounts and honesty" },
+    { t: "h3", c: "Whose accounts will post, and will they say so?" },
     {
       t: "table",
       head: ["Ask", "Good answer", "Bad answer"],
@@ -61,7 +61,7 @@ export const post: Post = {
       t: "p",
       c: `These answers matter because Reddit’s position is clear. Its <a href="${spam}">spam policy</a> covers vote manipulation and using several accounts to fake engagement, and its <a href="${pro}">Reddit Pro terms</a> ask businesses to be transparent that they represent a brand. An agency that breaks these rules puts your brand’s name on the risk while it keeps the fee.`,
     },
-    { t: "h3", c: "Community knowledge" },
+    { t: "h3", c: "Do they know your communities?" },
     {
       t: "table",
       head: ["Ask", "Good answer", "Bad answer"],
@@ -77,7 +77,7 @@ export const post: Post = {
       c: "Question 7 is the most revealing one here. Removals happen to everyone on Reddit, so an agency claiming otherwise is either hiding them or hasn’t done much work. You want the team that can tell you why a post came down. Our guide to <a href=\"/blog/why-was-my-reddit-post-removed\">why Reddit posts get removed</a> gives you the vocabulary to test the answer.",
     },
     { t: "cta" },
-    { t: "h3", c: "Work and reporting" },
+    { t: "h3", c: "What will you actually get each month?" },
     {
       t: "table",
       head: ["Ask", "Good answer", "Bad answer"],
@@ -92,10 +92,10 @@ export const post: Post = {
       t: "p",
       c: `On question 12, <a href="${discovered}">Discovered Labs’ agency pricing survey</a> calls annual contracts “a red flag for Reddit marketing in 2026”. Reddit results take a few months to show, so a three-month minimum is reasonable. A year is a lot to commit before you’ve seen any.`,
     },
-    { t: "h2", c: "Run the sample comment test" },
+    { t: "h2", c: "How do you test the writing before you sign?" },
     {
       t: "p",
-      c: "This is the most useful ten minutes of the whole process. Ask each agency for three comments or posts it has written (anonymised is fine) and answer these questions about each:",
+      c: "This is the most useful ten minutes of the whole process. Ask each agency for three comments it has written, anonymised if it prefers. Read them as a community member would, then answer these questions about each:",
     },
     {
       t: "ol",
@@ -112,7 +112,7 @@ export const post: Post = {
       t: "p",
       c: "Then run a live test. Pick a real thread in your category and ask how they’d reply. A good writer gives you a reasonable draft within a day, and may tell you the thread isn’t worth joining. That second answer is often the better sign.",
     },
-    { t: "h2", c: "Score each agency the same way" },
+    { t: "h2", c: "How do you compare two agencies fairly?" },
     {
       t: "p",
       c: "Copy this scorecard and fill it in straight after each call, while the details are fresh. Score each line from 0 to 2. The weights reflect our advice: honesty and quality count double, because the damage from getting them wrong lasts longer than a contract.",
@@ -133,9 +133,9 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "The maximum is 20. As a rule of thumb, take anything under 12 off your list, and treat a 0 on accounts and disclosure as a veto whatever the total says. Compare price only between agencies that clear the bar.",
+      c: "The maximum is 20. Anything under 12 comes off your list. A 0 on accounts and disclosure is a veto, whatever the total says. And compare price only between the agencies that clear the bar.",
     },
-    { t: "h2", c: "Match the agency type to your stage" },
+    { t: "h2", c: "Which kind of agency fits your stage?" },
     {
       t: "table",
       head: ["Your situation", "Look for", "Be careful about"],
@@ -151,7 +151,7 @@ export const post: Post = {
       t: "p",
       c: "Weighing up whether to hire at all? Our comparison of a <a href=\"/blog/reddit-marketing-agency-vs-in-house\">Reddit agency vs an in-house team</a> covers the time and cost of each route.",
     },
-    {"t": "h2", "c": "What to send an agency before the call"},
+    {"t": "h2", "c": "What should you send them before the call?"},
     {"t": "p", "c": "A short brief gets you better answers and makes the proposals easier to compare. Send the same one to everyone, and notice who has read it when you speak."},
     {"t": "ul", "items": ["Your product in two sentences, and who buys it.", "Your top three competitors, and how you win or lose against them.", "Ten questions your buyers ask, in their own words.", "Any Reddit history you have: accounts, threads about you, past removals.", "The goal you chose, your budget range and who will approve content."]},
     {
@@ -165,7 +165,7 @@ export const post: Post = {
         "Don’t let an agency hold your only brand account. Keep ownership in your name.",
       ],
     },
-    { t: "h2", c: "Check their claims in 15 minutes" },
+    { t: "h2", c: "How do you check their claims in 15 minutes?" },
     {
       t: "ol",
       items: [
@@ -176,7 +176,7 @@ export const post: Post = {
         "<strong>Ask for a reference client</strong> you can speak to for ten minutes. Ask them what went wrong and how it was handled.",
       ],
     },
-    { t: "h2", c: "Put these terms in the contract" },
+    { t: "h2", c: "What should the contract say?" },
     {
       t: "code",
       label: "Clauses to ask for",
@@ -186,7 +186,7 @@ export const post: Post = {
       t: "p",
       c: `The “no prohibited tactics” clause does the most work. A reputable agency will sign it without argument, because <a href="${rules}">Reddit’s rules</a> already forbid those tactics. Hesitation here tells you what you needed to know.`,
     },
-    { t: "h2", c: "Run the first 90 days as a trial" },
+    { t: "h2", c: "How should the first 90 days run?" },
     {
       t: "table",
       head: ["Period", "What should happen", "What to check"],
@@ -199,9 +199,9 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Agree the review date and the measures on day one. Then the decision to continue rests on what you both said mattered. Our guide to <a href=\"/blog/how-to-track-brand-mentions-in-chatgpt\">tracking brand mentions in ChatGPT</a> will help you measure AI visibility yourself, so you aren’t relying only on the agency’s report.",
+      c: "Agree the review date and the measures on day one. Then continuing is a question about numbers you both already agreed, not about how the relationship feels. Our guide to <a href=\"/blog/how-to-track-brand-mentions-in-chatgpt\">tracking brand mentions in ChatGPT</a> will help you measure AI visibility yourself, so you aren’t relying only on the agency’s report.",
     },
-    { t: "h2", c: "Common mistakes when hiring" },
+    { t: "h2", c: "What do buyers get wrong when they hire?" },
     {
       t: "ul",
       items: [

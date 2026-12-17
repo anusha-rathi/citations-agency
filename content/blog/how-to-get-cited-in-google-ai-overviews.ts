@@ -17,7 +17,7 @@ export const post: Post = {
   targetQuery: "how to get cited in google ai overviews",
   status: "published",
   published: "2026-10-27",
-  updated: "2026-10-27",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -31,7 +31,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "Google’s guidance on this is short and honest: do good SEO. That’s true, and it can also feel unhelpful. This guide turns it into a concrete sequence you can work through page by page.",
+      c: "Google’s guidance on this is short and honest: do good SEO. That’s true, and it can also feel unhelpful. What moves a page is fan-out: Google runs several related searches behind one question, so a page that answers the sub-questions in clear sections gets picked more often than one long page that answers none of them precisely.",
     },
     { t: "h2", c: "What Google says is required" },
     {

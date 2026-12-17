@@ -16,7 +16,7 @@ export const post: Post = {
   targetQuery: "chatgpt traffic in google analytics 4",
   status: "published",
   published: "2026-10-27",
-  updated: "2026-10-27",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -30,7 +30,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide shows the quick check, then the permanent setup, then how to read the numbers.",
+      c: "Do the two-minute check before you build anything permanent. It tells you whether the traffic is big enough to justify the setup.",
     },
     { t: "h2", c: "The two-minute check" },
     {

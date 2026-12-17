@@ -14,7 +14,7 @@ export const post: Post = {
   targetQuery: "how to track brand mentions in chatgpt",
   status: "published",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -32,7 +32,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide is for marketers and founders who want a reliable monthly number without paying for an AI visibility platform yet.",
+      c: "A fixed sheet of 20–30 prompts, run logged out once a month, is a more reliable number than anything you see in your own account, and it costs about two hours.",
     },
     { t: "h2", c: "What you’re actually tracking" },
     {

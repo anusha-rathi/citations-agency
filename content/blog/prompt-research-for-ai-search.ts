@@ -14,7 +14,7 @@ export const post: Post = {
   targetQuery: "prompt research for ai search",
   status: "published",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-17",
   author: "Harshi Rathi",
   body: [
     {
@@ -32,7 +32,7 @@ export const post: Post = {
     },
     {
       t: "p",
-      c: "This guide is for marketers and founders who already know their keywords and want to know what buyers actually ask AI.",
+      c: "A day of collecting questions from sales calls, support tickets and Reddit gives you a list no keyword tool sells, because those tools index searches, not the sentences people type into a chat box.",
     },
     { t: "h2", c: "Keywords vs prompts: what’s different" },
     {
